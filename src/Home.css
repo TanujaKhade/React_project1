@@ -1,0 +1,17 @@
+/* .bg{
+    background-image:url("/public/f1.png");
+} */
+.hero-btn-outline {
+  background-color: #111;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 10px;
+  border: 2px solid #111;
+  transition: all 0.3s ease;
+}
+
+.hero-btn-outline:hover {
+  background-color: transparent;
+  color: #111;
+}
+

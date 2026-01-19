@@ -1,0 +1,17 @@
+.hover-card {
+  /* border-radius: 20px; */
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.hover-img {
+  width: 100%;
+  height: 100%;
+  /* border-radius: 20px; */
+  transition: transform 0.5s ease;
+}
+
+/* ZOOM EFFECT */
+.hover-card:hover .hover-img {
+  transform: scale(1.1);
+}
